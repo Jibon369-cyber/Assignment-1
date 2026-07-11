@@ -147,3 +147,52 @@ body {
   color: blue;
   border: 2px solid blue;
 }
+
+.speakers {
+  height: 100%;
+  width: 100%;
+  text-align: center;
+  padding: 4rem;
+}
+
+.speakers .section-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+}
+
+.speakers-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.speaker-card {
+  text-align: left;
+  border: 1px solid rgb(232, 230, 230);
+  border-radius: 10px;
+}
+
+.speaker-card img {
+  border-radius: 10px 10px 0 0;
+}
+
+.category {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: blue;
+  margin: 10px 0 7px 15px;
+}
+
+.speaker-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-left: 15px;
+}
+
+.speaker-title {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: rgb(82, 78, 78);
+  margin: 10px 0 15px 15px;
+}

@@ -309,3 +309,57 @@ hr {
 .pro button:hover {
   background: transparent;
 }
+
+.footer {
+  background: #111827;
+  color: #fff;
+  padding: 40px 0 20px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.footer-logo h2 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.footer-logo span {
+  color: #ff6b35;
+}
+
+.social-links {
+  display: flex;
+  gap: 18px;
+}
+
+.social-links img {
+  padding: 10px;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-links img:hover {
+  background: blue;
+  transform: translateY(-4px);
+}
+
+.footer hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.footer-bottom p {
+  color: #bbb;
+  font-size: 15px;
+}
